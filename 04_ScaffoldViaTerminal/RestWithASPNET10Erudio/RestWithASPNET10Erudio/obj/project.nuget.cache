@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "0hPJcg7+YgU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\amosd\\projects\\estudos\\.Net\\rest-with-asp-net-10-erudio\\04_ScaffoldViaTerminal\\RestWithASPNET10Erudio\\RestWithASPNET10Erudio\\RestWithASPNET10Erudio.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\amosd\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "C:\\Users\\amosd\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
